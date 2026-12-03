@@ -2,6 +2,8 @@
 
 Control Claude Code, OpenCode, and Codex CLI from a private WhatsApp or Telegram chat. The bridge runs on macOS, keeps interactive agent processes in `tmux`, and stores chat routing state in SQLite. Both channels support text, incoming images, and outgoing files.
 
+<p align="center"><img src="docs/demo.gif" width="400" alt="Starting a Codex session from Telegram, asking for a fix, reviewing the diff and committing"></p>
+
 ## Setup
 
 Requirements: macOS, Node.js 20.19+, 22.12+, or 24+, `tmux`, and at least one installed and authenticated agent CLI (`claude`, `opencode`, or Codex CLI 0.160.0+). The CLI must be available on the bridge account's `PATH`. Codex runs with a dedicated server for each bridge session.
