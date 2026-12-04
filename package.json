@@ -30,7 +30,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "better-sqlite3": "^11.10.0",
+    "better-sqlite3": "^13.2.0",
     "node-pty": "^1.0.0",
     "simple-git": "^4.0.2"
   },
