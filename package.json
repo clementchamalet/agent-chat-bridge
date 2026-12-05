@@ -30,16 +30,16 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "better-sqlite3": "^11.10.0",
+    "better-sqlite3": "^12.11.1",
     "node-pty": "^1.0.0",
     "simple-git": "^4.0.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
+    "@biomejs/biome": "2.6.9",
     "@types/better-sqlite3": "^7.6.12",
-    "@types/node": "^22.10.7",
+    "@types/node": "^26.6.11",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   }
 }

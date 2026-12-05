@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # better-sqlite3 13+ requires Node.js 22; stay on 12.x while Node.js 20 is supported.
+      - dependency-name: better-sqlite3
+        versions: [">=13"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

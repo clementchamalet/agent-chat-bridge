@@ -39,20 +39,20 @@ See [.env.example](.env.example) for working directories, models, timeouts, limi
 
 ## Commands
 
-| Command | Action |
-| --- | --- |
-| `/new [engine] [model\|--model name] [effort] [path]` | Start a conversation |
-| `/sessions [filter] [--all]` | Browse and resume conversations |
-| `/repo [filter]` | Switch the working directory |
-| `/file [name]` | Send a file from the working directory |
-| `/stop` | Interrupt the current turn |
-| `/kill` | Stop the process and clear queued input |
-| `/discard` | Clear queued input or cancel the pending initial prompt |
-| `/status`, `/screen`, `/mac` | Show status, terminal screen, or local attach command |
-| `/diff` | Show staged and unstaged changes and untracked filenames |
-| `/commit <message>` | Stage all changes, commit, and push to the configured remote |
-| `/verbose [on\|off]` | Toggle progress updates |
-| `/usage`, `/help` | Show supported usage information or commands |
+| Command                                               | Action                                                       |
+| ----------------------------------------------------- | ------------------------------------------------------------ |
+| `/new [engine] [model\|--model name] [effort] [path]` | Start a conversation                                         |
+| `/sessions [filter] [--all]`                          | Browse and resume conversations                              |
+| `/repo [filter]`                                      | Switch the working directory                                 |
+| `/file [name]`                                        | Send a file from the working directory                       |
+| `/stop`                                               | Interrupt the current turn                                   |
+| `/kill`                                               | Stop the process and clear queued input                      |
+| `/discard`                                            | Clear queued input or cancel the pending initial prompt      |
+| `/status`, `/screen`, `/mac`                          | Show status, terminal screen, or local attach command        |
+| `/diff`                                               | Show staged and unstaged changes and untracked filenames     |
+| `/commit <message>`                                   | Stage all changes, commit, and push to the configured remote |
+| `/verbose [on\|off]`                                  | Toggle progress updates                                      |
+| `/usage`, `/help`                                     | Show supported usage information or commands                 |
 
 Other slash commands go to the active agent. Quote paths containing spaces, for example `/new codex --model my-model "~/Projects/My App"`. Engines are `claude`, `opencode`, and `codex`. Effort levels (`low`, `medium`, `high`, `xhigh`, `max`) apply to Claude Code only. Switching engines clears inherited model and effort settings.
 
