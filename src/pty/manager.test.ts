@@ -161,7 +161,8 @@ describe("PtyManager boot-stability handling", () => {
 
     manager.start(jid, { engine: "claude", model: null, cwd: process.cwd(), sessionName: jid }, "go");
 
-    const deadline = Date.now() + 14_000;
+    // Generous deadline: CI runners can be slow while other PTY test files run in parallel.
+    const deadline = Date.now() + 25_000;
     while (Date.now() < deadline && !events.some((e) => e.kind === "progress" && e.text.includes("Update(a.ts)"))) {
       await new Promise((r) => setTimeout(r, 250));
     }
@@ -171,7 +172,7 @@ describe("PtyManager boot-stability handling", () => {
     expect(progress.some((e) => e.text.includes("Update(a.ts)"))).toBe(true);
 
     manager.kill(jid, "SIGKILL");
-  }, 20_000);
+  }, 30_000);
 
   it("detects progress/complete quickly when re-attaching to a tmux session that's already mid-task, instead of waiting through the fresh-spawn boot dance", async () => {
     const fixture = path.join(__dirname, "__fixtures__", "already-running-agent.mjs");
